@@ -1,5 +1,5 @@
 ## Sample recipe document
-`{
+    {
 	"id": "aaaaaaa",
 	"name": "Firecracker Shrimp Tacos",
 	"tags": [
@@ -114,4 +114,4 @@
 			"Whisk all ingredients together. Season with salt and pepper to taste."
 		]
 	}]
-}`
+    }
